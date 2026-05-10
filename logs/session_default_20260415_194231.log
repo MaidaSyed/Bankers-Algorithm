@@ -1,0 +1,39 @@
+2026-04-15 19:42:31.251097 [INFO]          Logger | Log file initialized: ./logs/session_default_20260415_194231.log
+2026-04-15 19:42:31.470173 [INFO]             GUI | Application started
+2026-04-15 19:42:31.470295 [DEBUG]    BankerSystem | Initialized with 5 processes, 3 resources
+2026-04-15 19:42:31.470317 [INFO]    BankerSystem | System initialized successfully
+2026-04-15 19:42:31.470350 [INFO]             GUI | Banker System initialized successfully
+2026-04-15 19:42:31.470371 [INFO]  RequestHandler | Initialized
+2026-04-15 19:42:31.607472 [DEBUG] SafetyAlgorithm | Safety check completed in 5 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 19:42:31.607971 [INFO]             GUI | Application started
+2026-04-15 19:42:31.607998 [INFO]             GUI | Main window created and displayed
+2026-04-15 19:42:51.205650 [DEBUG]    BankerSystem | Allocated [1, 0, 0] to process 0
+2026-04-15 19:42:51.205843 [DEBUG] SafetyAlgorithm | Safety check completed in 34 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 19:42:51.205916 [INFO]  RequestHandler | Request GRANTED for P0 with safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 19:42:51.206447 [INFO]             GUI | P0 request: ✓ GRANTED
+2026-04-15 19:42:51.206584 [DEBUG] SafetyAlgorithm | Safety check completed in 24 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 19:43:01.535408 [DEBUG]    BankerSystem | Allocated [0, 1, 2] to process 1
+2026-04-15 19:43:01.535691 [DEBUG] SafetyAlgorithm | Safety check completed in 32 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 19:43:01.535815 [INFO]  RequestHandler | Request GRANTED for P1 with safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 19:43:01.536556 [INFO]             GUI | P1 request: ✓ GRANTED
+2026-04-15 19:43:01.536762 [DEBUG] SafetyAlgorithm | Safety check completed in 34 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 19:43:08.826793 [INFO]  RequestHandler | Request denied (exceeds need) for P2
+2026-04-15 19:43:08.827469 [WARNING]             GUI | P2 request: ✗ DENIED (exceeds need)
+2026-04-15 19:43:08.827723 [DEBUG] SafetyAlgorithm | Safety check completed in 21 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 19:43:17.550032 [DEBUG]    BankerSystem | Allocated [1, 0, 0] to process 2
+2026-04-15 19:43:17.550387 [DEBUG] SafetyAlgorithm | Safety check completed in 57 μs. Result: SAFE. Safe sequence: P1 → P3 → P2 → P0 → P4
+2026-04-15 19:43:17.550495 [INFO]  RequestHandler | Request GRANTED for P2 with safe sequence: P1 → P3 → P2 → P0 → P4
+2026-04-15 19:43:17.551114 [INFO]             GUI | P2 request: ✓ GRANTED
+2026-04-15 19:43:17.551318 [DEBUG] SafetyAlgorithm | Safety check completed in 27 μs. Result: SAFE. Safe sequence: P1 → P3 → P2 → P0 → P4
+2026-04-15 19:43:25.309187 [INFO]  RequestHandler | Request denied (insufficient available) for P4
+2026-04-15 19:43:25.309931 [WARNING]             GUI | P4 request: ✗ DENIED (insufficient)
+2026-04-15 19:43:25.310165 [DEBUG] SafetyAlgorithm | Safety check completed in 32 μs. Result: SAFE. Safe sequence: P1 → P3 → P2 → P0 → P4
+2026-04-15 19:43:32.118858 [DEBUG]    BankerSystem | Allocated [1, 0, 0] to process 4
+2026-04-15 19:43:32.119083 [DEBUG] SafetyAlgorithm | Safety check completed in 22 μs. Result: UNSAFE. Safe sequence: N/A
+2026-04-15 19:43:32.119179 [DEBUG]    BankerSystem | Rolled back allocation of [1, 0, 0] from process 4
+2026-04-15 19:43:32.119303 [INFO]  RequestHandler | Request DENIED for P4 - would result in unsafe state
+2026-04-15 19:43:32.120116 [WARNING]             GUI | P4 request: ✗ DENIED (unsafe)
+2026-04-15 19:43:32.120406 [DEBUG] SafetyAlgorithm | Safety check completed in 40 μs. Result: SAFE. Safe sequence: P1 → P3 → P2 → P0 → P4
+2026-04-15 19:43:53.745455 [INFO]    BankerSystem | System initialized successfully
+2026-04-15 19:43:53.745795 [DEBUG] SafetyAlgorithm | Safety check completed in 16 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 19:43:53.749022 [INFO]             GUI | System reset to initial state

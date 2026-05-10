@@ -1,0 +1,68 @@
+2026-05-10 20:32:03.338996 [INFO]          Logger | Log file initialized: ./logs/session_default_20260510_203203.log
+2026-05-10 20:32:03.550404 [INFO]             GUI | Application started
+2026-05-10 20:32:05.714089 [INFO]    InputHandler | Loaded preset example 1 (Small)
+2026-05-10 20:32:05.714238 [DEBUG]    BankerSystem | Initialized with 5 processes, 3 resources
+2026-05-10 20:32:05.714316 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 20:32:05.714385 [INFO]             GUI | Banker System initialized successfully with user input
+2026-05-10 20:32:05.714480 [INFO]  RequestHandler | Initialized
+2026-05-10 20:32:05.932138 [DEBUG] SafetyAlgorithm | Safety check completed in 30 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:32:05.932684 [INFO]             GUI | Application started
+2026-05-10 20:32:05.932711 [INFO]             GUI | Main window created and displayed
+2026-05-10 20:32:27.265757 [DEBUG]    BankerSystem | Allocated [1, 2, 2] to process 1
+2026-05-10 20:32:27.265963 [DEBUG] SafetyAlgorithm | Safety check completed in 67 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:32:27.266018 [INFO]  RequestHandler | Request GRANTED for P1 with safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:32:27.266062 [INFO]  RequestHandler | Process P1 completing
+2026-05-10 20:32:27.266106 [INFO]    BankerSystem | Process 1 deallocated, released [3, 2, 2]
+2026-05-10 20:32:27.266200 [DEBUG] SafetyAlgorithm | Safety check completed in 53 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:32:27.266265 [INFO]  RequestHandler | Process P1 completed after grant; resources released to available pool
+2026-05-10 20:32:27.266744 [INFO]             GUI | P1 request: ✓ GRANTED
+2026-05-10 20:32:27.267072 [DEBUG] SafetyAlgorithm | Safety check completed in 82 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:32:57.713316 [DEBUG]    BankerSystem | Allocated [0, 1, 0] to process 3
+2026-05-10 20:32:57.713597 [DEBUG] SafetyAlgorithm | Safety check completed in 81 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:32:57.713682 [INFO]  RequestHandler | Request GRANTED for P3 with safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:32:57.714110 [INFO]             GUI | P3 request: ✓ GRANTED
+2026-05-10 20:32:57.714412 [DEBUG] SafetyAlgorithm | Safety check completed in 117 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:33:13.713206 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 20:33:13.713743 [DEBUG] SafetyAlgorithm | Safety check completed in 110 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:33:13.716314 [INFO]             GUI | System reset to initial state
+2026-05-10 20:33:51.477390 [DEBUG]    BankerSystem | Allocated [1, 2, 2] to process 1
+2026-05-10 20:33:51.477649 [DEBUG] SafetyAlgorithm | Safety check completed in 68 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:33:51.477716 [INFO]  RequestHandler | Request GRANTED for P1 with safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:33:51.477760 [INFO]  RequestHandler | Process P1 completing
+2026-05-10 20:33:51.477807 [INFO]    BankerSystem | Process 1 deallocated, released [3, 2, 2]
+2026-05-10 20:33:51.477905 [DEBUG] SafetyAlgorithm | Safety check completed in 53 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:33:51.477952 [INFO]  RequestHandler | Process P1 completed after grant; resources released to available pool
+2026-05-10 20:33:51.478334 [INFO]             GUI | P1 request: ✓ GRANTED
+2026-05-10 20:33:51.478662 [DEBUG] SafetyAlgorithm | Safety check completed in 83 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:34:20.048712 [DEBUG]    BankerSystem | Allocated [0, 1, 1] to process 3
+2026-05-10 20:34:20.048930 [DEBUG] SafetyAlgorithm | Safety check completed in 85 μs. Result: SAFE. Safe sequence: P3 → P0 → P1 → P2 → P4
+2026-05-10 20:34:20.049055 [INFO]  RequestHandler | Request GRANTED for P3 with safe sequence: P3 → P0 → P1 → P2 → P4
+2026-05-10 20:34:20.049123 [INFO]  RequestHandler | Process P3 completing
+2026-05-10 20:34:20.049189 [INFO]    BankerSystem | Process 3 deallocated, released [2, 2, 2]
+2026-05-10 20:34:20.049325 [DEBUG] SafetyAlgorithm | Safety check completed in 67 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:34:20.049408 [INFO]  RequestHandler | Process P3 completed after grant; resources released to available pool
+2026-05-10 20:34:20.049801 [INFO]             GUI | P3 request: ✓ GRANTED
+2026-05-10 20:34:20.050057 [DEBUG] SafetyAlgorithm | Safety check completed in 59 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:34:45.650731 [DEBUG]    BankerSystem | Allocated [7, 4, 3] to process 0
+2026-05-10 20:34:45.650952 [DEBUG] SafetyAlgorithm | Safety check completed in 66 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:34:45.651019 [INFO]  RequestHandler | Request GRANTED for P0 with safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:34:45.651073 [INFO]  RequestHandler | Process P0 completing
+2026-05-10 20:34:45.651123 [INFO]    BankerSystem | Process 0 deallocated, released [7, 5, 3]
+2026-05-10 20:34:45.651221 [DEBUG] SafetyAlgorithm | Safety check completed in 51 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:34:45.651274 [INFO]  RequestHandler | Process P0 completed after grant; resources released to available pool
+2026-05-10 20:34:45.651807 [INFO]             GUI | P0 request: ✓ GRANTED
+2026-05-10 20:34:45.652189 [DEBUG] SafetyAlgorithm | Safety check completed in 91 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:35:28.550424 [DEBUG]    BankerSystem | Allocated [6, 0, 0] to process 2
+2026-05-10 20:35:28.550602 [DEBUG] SafetyAlgorithm | Safety check completed in 58 μs. Result: SAFE. Safe sequence: P2 → P0 → P1 → P3 → P4
+2026-05-10 20:35:28.550658 [INFO]  RequestHandler | Request GRANTED for P2 with safe sequence: P2 → P0 → P1 → P3 → P4
+2026-05-10 20:35:28.550699 [INFO]  RequestHandler | Process P2 completing
+2026-05-10 20:35:28.550738 [INFO]    BankerSystem | Process 2 deallocated, released [9, 0, 2]
+2026-05-10 20:35:28.550829 [DEBUG] SafetyAlgorithm | Safety check completed in 44 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:35:28.550871 [INFO]  RequestHandler | Process P2 completed after grant; resources released to available pool
+2026-05-10 20:35:28.551157 [INFO]             GUI | P2 request: ✓ GRANTED
+2026-05-10 20:35:28.551344 [DEBUG] SafetyAlgorithm | Safety check completed in 48 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:35:39.378329 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 20:35:39.378805 [DEBUG] SafetyAlgorithm | Safety check completed in 70 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:35:39.380531 [INFO]             GUI | System reset to initial state
+2026-05-10 20:35:41.847635 [INFO]             GUI | Application closed
+2026-05-10 20:35:41.847780 [INFO]          Logger | Shutting down...

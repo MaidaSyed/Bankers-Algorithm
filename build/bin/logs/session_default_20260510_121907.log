@@ -1,0 +1,10 @@
+2026-05-10 12:19:07.469591 [INFO]          Logger | Log file initialized: ./logs/session_default_20260510_121907.log
+2026-05-10 12:19:07.469827 [INFO]    InputHandler | Dimensions accepted: 3 processes, 2 resources
+2026-05-10 12:19:07.469924 [INFO]    InputHandler | Allocation matrix accepted
+2026-05-10 12:19:07.470001 [INFO]    InputHandler | Maximum matrix accepted
+2026-05-10 12:19:07.470058 [INFO]    InputHandler | Available vector accepted
+2026-05-10 12:19:07.470106 [DEBUG]    BankerSystem | Initialized with 3 processes, 2 resources
+2026-05-10 12:19:07.470253 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 12:19:07.470334 [INFO]  RequestHandler | Initialized
+2026-05-10 12:19:07.470849 [INFO]  BatchProcessor | Processing complete
+2026-05-10 12:19:07.470929 [INFO]          Logger | Shutting down...

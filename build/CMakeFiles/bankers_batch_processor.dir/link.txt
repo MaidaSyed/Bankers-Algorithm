@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/bankers_batch_processor.dir/src/batch_processor.cpp.o -o bin/bankers_batch_processor  lib/libbankers_core.a -lpthread 

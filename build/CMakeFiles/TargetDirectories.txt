@@ -1,0 +1,7 @@
+/home/ammad-ahmed/OSProject/build/CMakeFiles/bankers_core.dir
+/home/ammad-ahmed/OSProject/build/CMakeFiles/bankers_simulator_gui.dir
+/home/ammad-ahmed/OSProject/build/CMakeFiles/bankers_batch_processor.dir
+/home/ammad-ahmed/OSProject/build/CMakeFiles/bankers_test_runner.dir
+/home/ammad-ahmed/OSProject/build/CMakeFiles/test.dir
+/home/ammad-ahmed/OSProject/build/CMakeFiles/edit_cache.dir
+/home/ammad-ahmed/OSProject/build/CMakeFiles/rebuild_cache.dir

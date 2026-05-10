@@ -1,0 +1,54 @@
+2026-05-10 12:22:28.455580 [INFO]          Logger | Log file initialized: ./logs/session_default_20260510_122228.log
+2026-05-10 12:22:28.455943 [DEBUG]    BankerSystem | Initialized with 10 processes, 5 resources
+2026-05-10 12:22:28.456128 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 12:22:28.456366 [INFO]  RequestHandler | Initialized
+2026-05-10 12:22:28.456478 [DEBUG]    BankerSystem | Allocated [1, 0, 0, 0, 0] to process 0
+2026-05-10 12:22:28.456719 [DEBUG] SafetyAlgorithm | Safety check completed in 181 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4 → P5 → P6 → P7 → P8 → P9
+2026-05-10 12:22:28.456793 [INFO]  RequestHandler | Request GRANTED for P0 with safe sequence: P0 → P1 → P2 → P3 → P4 → P5 → P6 → P7 → P8 → P9
+2026-05-10 12:22:28.456912 [DEBUG]    BankerSystem | Allocated [0, 1, 0, 0, 0] to process 1
+2026-05-10 12:22:28.457287 [DEBUG] SafetyAlgorithm | Safety check completed in 289 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4 → P5 → P6 → P7 → P8 → P9
+2026-05-10 12:22:28.457607 [INFO]  RequestHandler | Request GRANTED for P1 with safe sequence: P0 → P1 → P2 → P3 → P4 → P5 → P6 → P7 → P8 → P9
+2026-05-10 12:22:28.457772 [DEBUG]    BankerSystem | Allocated [1, 1, 0, 0, 0] to process 2
+2026-05-10 12:22:28.458017 [DEBUG] SafetyAlgorithm | Safety check completed in 134 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4 → P5 → P6 → P7 → P8 → P9
+2026-05-10 12:22:28.458082 [INFO]  RequestHandler | Request GRANTED for P2 with safe sequence: P0 → P1 → P2 → P3 → P4 → P5 → P6 → P7 → P8 → P9
+2026-05-10 12:22:28.458226 [DEBUG]    BankerSystem | Allocated [1, 1, 1, 0, 0] to process 3
+2026-05-10 12:22:28.458446 [DEBUG] SafetyAlgorithm | Safety check completed in 131 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4 → P5 → P6 → P7 → P8 → P9
+2026-05-10 12:22:28.458512 [INFO]  RequestHandler | Request GRANTED for P3 with safe sequence: P0 → P1 → P2 → P3 → P4 → P5 → P6 → P7 → P8 → P9
+2026-05-10 12:22:28.458592 [DEBUG]    BankerSystem | Allocated [0, 0, 1, 1, 0] to process 4
+2026-05-10 12:22:28.458876 [DEBUG] SafetyAlgorithm | Safety check completed in 194 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4 → P5 → P6 → P7 → P8 → P9
+2026-05-10 12:22:28.458956 [INFO]  RequestHandler | Request GRANTED for P4 with safe sequence: P0 → P1 → P2 → P3 → P4 → P5 → P6 → P7 → P8 → P9
+2026-05-10 12:22:28.459355 [DEBUG]    BankerSystem | Initialized with 3 processes, 2 resources
+2026-05-10 12:22:28.459498 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 12:22:28.459561 [INFO]  RequestHandler | Initialized
+2026-05-10 12:22:28.459626 [DEBUG]    BankerSystem | Allocated [1, 0] to process 0
+2026-05-10 12:22:28.459714 [DEBUG] SafetyAlgorithm | Safety check completed in 39 μs. Result: SAFE. Safe sequence: P0 → P1 → P2
+2026-05-10 12:22:28.459763 [INFO]  RequestHandler | Request GRANTED for P0 with safe sequence: P0 → P1 → P2
+2026-05-10 12:22:28.459876 [DEBUG] SafetyAlgorithm | Safety check completed in 35 μs. Result: SAFE. Safe sequence: P0 → P1 → P2
+2026-05-10 12:22:28.460050 [DEBUG]    BankerSystem | Initialized with 5 processes, 3 resources
+2026-05-10 12:22:28.460191 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 12:22:28.460259 [INFO]  RequestHandler | Initialized
+2026-05-10 12:22:28.460330 [DEBUG]    BankerSystem | Allocated [1, 0, 0] to process 0
+2026-05-10 12:22:28.460430 [DEBUG] SafetyAlgorithm | Safety check completed in 55 μs. Result: UNSAFE. Safe sequence: N/A
+2026-05-10 12:22:28.460489 [DEBUG]    BankerSystem | Rolled back allocation of [1, 0, 0] from process 0
+2026-05-10 12:22:28.460530 [INFO]  RequestHandler | Request DENIED for P0 - would result in unsafe state
+2026-05-10 12:22:28.460608 [DEBUG]    BankerSystem | Allocated [0, 1, 0] to process 1
+2026-05-10 12:22:28.460707 [DEBUG] SafetyAlgorithm | Safety check completed in 51 μs. Result: UNSAFE. Safe sequence: N/A
+2026-05-10 12:22:28.460793 [DEBUG]    BankerSystem | Rolled back allocation of [0, 1, 0] from process 1
+2026-05-10 12:22:28.460844 [INFO]  RequestHandler | Request DENIED for P1 - would result in unsafe state
+2026-05-10 12:22:28.460922 [DEBUG]    BankerSystem | Allocated [0, 1, 0] to process 2
+2026-05-10 12:22:28.461021 [DEBUG] SafetyAlgorithm | Safety check completed in 52 μs. Result: UNSAFE. Safe sequence: N/A
+2026-05-10 12:22:28.461068 [DEBUG]    BankerSystem | Rolled back allocation of [0, 1, 0] from process 2
+2026-05-10 12:22:28.461106 [INFO]  RequestHandler | Request DENIED for P2 - would result in unsafe state
+2026-05-10 12:22:28.461235 [DEBUG]    BankerSystem | Allocated [0, 0, 1] to process 3
+2026-05-10 12:22:28.461346 [DEBUG] SafetyAlgorithm | Safety check completed in 53 μs. Result: UNSAFE. Safe sequence: N/A
+2026-05-10 12:22:28.461394 [DEBUG]    BankerSystem | Rolled back allocation of [0, 0, 1] from process 3
+2026-05-10 12:22:28.461432 [INFO]  RequestHandler | Request DENIED for P3 - would result in unsafe state
+2026-05-10 12:22:28.461500 [DEBUG]    BankerSystem | Allocated [1, 1, 1] to process 4
+2026-05-10 12:22:28.461606 [DEBUG] SafetyAlgorithm | Safety check completed in 51 μs. Result: UNSAFE. Safe sequence: N/A
+2026-05-10 12:22:28.461654 [DEBUG]    BankerSystem | Rolled back allocation of [1, 1, 1] from process 4
+2026-05-10 12:22:28.461692 [INFO]  RequestHandler | Request DENIED for P4 - would result in unsafe state
+2026-05-10 12:22:28.461985 [DEBUG]    BankerSystem | Initialized with 3 processes, 2 resources
+2026-05-10 12:22:28.462113 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 12:22:28.462233 [INFO]  RequestHandler | Initialized
+2026-05-10 12:22:28.462294 [INFO]  RequestHandler | Request denied (insufficient available) for P0
+2026-05-10 12:22:28.462698 [INFO]          Logger | Shutting down...

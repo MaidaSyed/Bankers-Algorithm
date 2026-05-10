@@ -1,0 +1,36 @@
+2026-05-10 20:12:38.270579 [INFO]          Logger | Log file initialized: ./logs/session_default_20260510_201238.log
+2026-05-10 20:12:38.480206 [INFO]             GUI | Application started
+2026-05-10 20:12:45.151140 [INFO]    InputHandler | Dimensions accepted: 6 processes, 3 resources
+2026-05-10 20:13:11.805146 [INFO]    InputHandler | Allocation matrix accepted
+2026-05-10 20:13:33.762159 [INFO]    InputHandler | Maximum matrix accepted
+2026-05-10 20:13:37.065820 [INFO]    InputHandler | Available vector accepted
+2026-05-10 20:13:37.066050 [DEBUG]    BankerSystem | Initialized with 6 processes, 3 resources
+2026-05-10 20:13:37.066158 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 20:13:37.066239 [INFO]             GUI | Banker System initialized successfully with user input
+2026-05-10 20:13:37.066302 [INFO]  RequestHandler | Initialized
+2026-05-10 20:13:37.299804 [DEBUG] SafetyAlgorithm | Safety check completed in 26 μs. Result: SAFE. Safe sequence: P2 → P0 → P3 → P1 → P4 → P5
+2026-05-10 20:13:37.300342 [INFO]             GUI | Application started
+2026-05-10 20:13:37.300371 [INFO]             GUI | Main window created and displayed
+2026-05-10 20:17:27.799383 [DEBUG]    BankerSystem | Allocated [1, 1, 3] to process 2
+2026-05-10 20:17:27.799640 [DEBUG] SafetyAlgorithm | Safety check completed in 91 μs. Result: SAFE. Safe sequence: P2 → P0 → P3 → P1 → P4 → P5
+2026-05-10 20:17:27.799718 [INFO]  RequestHandler | Request GRANTED for P2 with safe sequence: P2 → P0 → P3 → P1 → P4 → P5
+2026-05-10 20:17:27.799780 [INFO]  RequestHandler | Process P2 completing
+2026-05-10 20:17:27.799843 [INFO]    BankerSystem | Process 2 deallocated, released [4, 1, 5]
+2026-05-10 20:17:27.799969 [DEBUG] SafetyAlgorithm | Safety check completed in 65 μs. Result: SAFE. Safe sequence: P0 → P2 → P3 → P1 → P4 → P5
+2026-05-10 20:17:27.800031 [INFO]  RequestHandler | Process P2 completed after grant; resources released to available pool
+2026-05-10 20:17:27.800407 [INFO]             GUI | P2 request: ✓ GRANTED
+2026-05-10 20:17:27.800591 [DEBUG] SafetyAlgorithm | Safety check completed in 50 μs. Result: SAFE. Safe sequence: P0 → P2 → P3 → P1 → P4 → P5
+2026-05-10 20:17:59.831183 [DEBUG]    BankerSystem | Allocated [3, 1, 1] to process 0
+2026-05-10 20:17:59.831507 [DEBUG] SafetyAlgorithm | Safety check completed in 137 μs. Result: SAFE. Safe sequence: P0 → P2 → P3 → P1 → P4 → P5
+2026-05-10 20:17:59.831624 [INFO]  RequestHandler | Request GRANTED for P0 with safe sequence: P0 → P2 → P3 → P1 → P4 → P5
+2026-05-10 20:17:59.831725 [INFO]  RequestHandler | Process P0 completing
+2026-05-10 20:17:59.831837 [INFO]    BankerSystem | Process 0 deallocated, released [7, 4, 1]
+2026-05-10 20:17:59.832045 [DEBUG] SafetyAlgorithm | Safety check completed in 101 μs. Result: SAFE. Safe sequence: P0 → P2 → P3 → P1 → P4 → P5
+2026-05-10 20:17:59.832164 [INFO]  RequestHandler | Process P0 completed after grant; resources released to available pool
+2026-05-10 20:17:59.832820 [INFO]             GUI | P0 request: ✓ GRANTED
+2026-05-10 20:17:59.833086 [DEBUG] SafetyAlgorithm | Safety check completed in 88 μs. Result: SAFE. Safe sequence: P0 → P2 → P3 → P1 → P4 → P5
+2026-05-10 20:18:26.502786 [ERROR]    BankerSystem | Invalid allocation matrix dimensions
+2026-05-10 20:18:30.769613 [ERROR]    BankerSystem | Invalid allocation matrix dimensions
+2026-05-10 20:18:35.920245 [ERROR]    BankerSystem | Invalid allocation matrix dimensions
+2026-05-10 20:18:41.079495 [INFO]             GUI | Application closed
+2026-05-10 20:18:41.079636 [INFO]          Logger | Shutting down...

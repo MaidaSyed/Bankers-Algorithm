@@ -1,0 +1,8 @@
+2026-05-10 12:19:01.812483 [INFO]          Logger | Log file initialized: ./logs/session_default_20260510_121901.log
+2026-05-10 12:19:01.812699 [INFO]    InputHandler | Dimensions accepted: 2 processes, 2 resources
+2026-05-10 12:19:01.812782 [INFO]    InputHandler | Allocation matrix accepted
+2026-05-10 12:19:01.812862 [INFO]    InputHandler | Maximum matrix accepted
+2026-05-10 12:19:01.812921 [INFO]    InputHandler | Available vector accepted
+2026-05-10 12:19:01.812962 [DEBUG]    BankerSystem | Initialized with 2 processes, 2 resources
+2026-05-10 12:19:01.813010 [ERROR]    BankerSystem | Allocation[0][1] > Maximum: 1 > 0
+2026-05-10 12:19:01.813059 [INFO]          Logger | Shutting down...

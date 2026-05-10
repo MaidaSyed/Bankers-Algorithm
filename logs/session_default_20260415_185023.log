@@ -1,0 +1,18 @@
+2026-04-15 18:50:23.799320 [INFO]          Logger | Log file initialized: ./logs/session_default_20260415_185023.log
+2026-04-15 18:50:23.799393 [DEBUG]    BankerSystem | Initialized with 5 processes, 3 resources
+2026-04-15 18:50:23.799429 [INFO]    BankerSystem | System initialized successfully
+2026-04-15 18:50:23.799475 [INFO]  RequestHandler | Initialized
+2026-04-15 18:50:23.799506 [DEBUG]    BankerSystem | Allocated [0, 0, 2] to process 1
+2026-04-15 18:50:23.799544 [DEBUG] SafetyAlgorithm | Safety check completed in 11 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 18:50:23.799569 [INFO]  RequestHandler | Request GRANTED for P1 with safe sequence: P1 → P3 → P0 → P2 → P4
+2026-04-15 18:50:23.799605 [DEBUG]    BankerSystem | Allocated [2, 0, 0] to process 2
+2026-04-15 18:50:23.799647 [DEBUG] SafetyAlgorithm | Safety check completed in 8 μs. Result: SAFE. Safe sequence: P1 → P3 → P2 → P0 → P4
+2026-04-15 18:50:23.799672 [INFO]  RequestHandler | Request GRANTED for P2 with safe sequence: P1 → P3 → P2 → P0 → P4
+2026-04-15 18:50:23.799703 [DEBUG]    BankerSystem | Allocated [0, 2, 0] to process 0
+2026-04-15 18:50:23.799729 [DEBUG] SafetyAlgorithm | Safety check completed in 4 μs. Result: UNSAFE. Safe sequence: N/A
+2026-04-15 18:50:23.799752 [DEBUG]    BankerSystem | Rolled back allocation of [0, 2, 0] from process 0
+2026-04-15 18:50:23.799772 [INFO]  RequestHandler | Request DENIED for P0 - would result in unsafe state
+2026-04-15 18:50:23.799797 [INFO]  RequestHandler | Request denied (exceeds need) for P3
+2026-04-15 18:50:23.799830 [INFO]  RequestHandler | Request denied (insufficient available) for P4
+2026-04-15 18:50:23.799903 [INFO]  BatchProcessor | Processing complete
+2026-04-15 18:50:23.799938 [INFO]          Logger | Shutting down...

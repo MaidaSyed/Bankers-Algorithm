@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/bankers_test_runner.dir/tests/test_runner.cpp.o -o bin/bankers_test_runner  lib/libbankers_core.a -lpthread 

@@ -1,0 +1,2 @@
+/usr/bin/ar qc lib/libbankers_core.a CMakeFiles/bankers_core.dir/src/banker.cpp.o CMakeFiles/bankers_core.dir/src/safety_algorithm.cpp.o CMakeFiles/bankers_core.dir/src/request_handler.cpp.o CMakeFiles/bankers_core.dir/src/utils.cpp.o CMakeFiles/bankers_core.dir/src/logger.cpp.o CMakeFiles/bankers_core.dir/src/request_generator.cpp.o CMakeFiles/bankers_core.dir/src/input_handler.cpp.o
+/usr/bin/ranlib lib/libbankers_core.a

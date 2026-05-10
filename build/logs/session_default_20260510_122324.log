@@ -1,0 +1,12 @@
+2026-05-10 12:23:24.083743 [INFO]          Logger | Log file initialized: ./logs/session_default_20260510_122324.log
+2026-05-10 12:23:24.287208 [INFO]             GUI | Application started
+2026-05-10 12:23:29.686438 [INFO]    InputHandler | Loaded preset example 1 (Small)
+2026-05-10 12:23:29.686573 [DEBUG]    BankerSystem | Initialized with 5 processes, 3 resources
+2026-05-10 12:23:29.686628 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 12:23:29.686665 [INFO]             GUI | Banker System initialized successfully with user input
+2026-05-10 12:23:29.686693 [INFO]  RequestHandler | Initialized
+2026-05-10 12:23:29.912020 [DEBUG] SafetyAlgorithm | Safety check completed in 27 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 12:23:29.912626 [INFO]             GUI | Application started
+2026-05-10 12:23:29.912674 [INFO]             GUI | Main window created and displayed
+2026-05-10 12:23:34.465773 [INFO]             GUI | Application closed
+2026-05-10 12:23:34.465967 [INFO]          Logger | Shutting down...

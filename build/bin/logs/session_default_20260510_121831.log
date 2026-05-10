@@ -1,0 +1,7 @@
+2026-05-10 12:18:31.177980 [INFO]          Logger | Log file initialized: ./logs/session_default_20260510_121831.log
+2026-05-10 12:18:31.178875 [INFO]    InputHandler | Loaded preset example 1 (Small)
+2026-05-10 12:18:31.179677 [DEBUG]    BankerSystem | Initialized with 5 processes, 3 resources
+2026-05-10 12:18:31.180119 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 12:18:31.180245 [INFO]  RequestHandler | Initialized
+2026-05-10 12:18:31.183377 [INFO]  BatchProcessor | Processing complete
+2026-05-10 12:18:31.183485 [INFO]          Logger | Shutting down...

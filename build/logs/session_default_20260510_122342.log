@@ -1,0 +1,15 @@
+2026-05-10 12:23:42.799042 [INFO]          Logger | Log file initialized: ./logs/session_default_20260510_122342.log
+2026-05-10 12:23:42.979978 [INFO]             GUI | Application started
+2026-05-10 12:24:07.021868 [INFO]    InputHandler | Dimensions accepted: 6 processes, 3 resources
+2026-05-10 12:24:43.026220 [INFO]    InputHandler | Allocation matrix accepted
+2026-05-10 12:25:06.755899 [INFO]    InputHandler | Maximum matrix accepted
+2026-05-10 12:25:16.343657 [INFO]    InputHandler | Available vector accepted
+2026-05-10 12:25:16.343841 [DEBUG]    BankerSystem | Initialized with 6 processes, 3 resources
+2026-05-10 12:25:16.343909 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 12:25:16.343957 [INFO]             GUI | Banker System initialized successfully with user input
+2026-05-10 12:25:16.343991 [INFO]  RequestHandler | Initialized
+2026-05-10 12:25:16.580185 [DEBUG] SafetyAlgorithm | Safety check completed in 25 μs. Result: SAFE. Safe sequence: P2 → P0 → P3 → P1 → P4 → P5
+2026-05-10 12:25:16.580703 [INFO]             GUI | Application started
+2026-05-10 12:25:16.580731 [INFO]             GUI | Main window created and displayed
+2026-05-10 12:25:37.301009 [INFO]             GUI | Application closed
+2026-05-10 12:25:37.301232 [INFO]          Logger | Shutting down...

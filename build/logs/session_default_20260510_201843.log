@@ -1,0 +1,76 @@
+2026-05-10 20:18:43.011227 [INFO]          Logger | Log file initialized: ./logs/session_default_20260510_201843.log
+2026-05-10 20:18:43.208382 [INFO]             GUI | Application started
+2026-05-10 20:18:45.197664 [INFO]    InputHandler | Loaded preset example 1 (Small)
+2026-05-10 20:18:45.197827 [DEBUG]    BankerSystem | Initialized with 5 processes, 3 resources
+2026-05-10 20:18:45.197918 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 20:18:45.197999 [INFO]             GUI | Banker System initialized successfully with user input
+2026-05-10 20:18:45.198066 [INFO]  RequestHandler | Initialized
+2026-05-10 20:18:45.422943 [DEBUG] SafetyAlgorithm | Safety check completed in 24 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:18:45.423674 [INFO]             GUI | Application started
+2026-05-10 20:18:45.423706 [INFO]             GUI | Main window created and displayed
+2026-05-10 20:19:26.499912 [DEBUG]    BankerSystem | Allocated [1, 2, 2] to process 1
+2026-05-10 20:19:26.500118 [DEBUG] SafetyAlgorithm | Safety check completed in 65 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:19:26.500174 [INFO]  RequestHandler | Request GRANTED for P1 with safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:19:26.500216 [INFO]  RequestHandler | Process P1 completing
+2026-05-10 20:19:26.500263 [INFO]    BankerSystem | Process 1 deallocated, released [3, 2, 2]
+2026-05-10 20:19:26.500360 [DEBUG] SafetyAlgorithm | Safety check completed in 52 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:19:26.500405 [INFO]  RequestHandler | Process P1 completed after grant; resources released to available pool
+2026-05-10 20:19:26.500833 [INFO]             GUI | P1 request: ✓ GRANTED
+2026-05-10 20:19:26.501063 [DEBUG] SafetyAlgorithm | Safety check completed in 70 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:19:39.232193 [DEBUG]    BankerSystem | Allocated [0, 1, 1] to process 3
+2026-05-10 20:19:39.232416 [DEBUG] SafetyAlgorithm | Safety check completed in 87 μs. Result: SAFE. Safe sequence: P3 → P0 → P1 → P2 → P4
+2026-05-10 20:19:39.232547 [INFO]  RequestHandler | Request GRANTED for P3 with safe sequence: P3 → P0 → P1 → P2 → P4
+2026-05-10 20:19:39.232612 [INFO]  RequestHandler | Process P3 completing
+2026-05-10 20:19:39.232685 [INFO]    BankerSystem | Process 3 deallocated, released [2, 2, 2]
+2026-05-10 20:19:39.232820 [DEBUG] SafetyAlgorithm | Safety check completed in 63 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:19:39.232892 [INFO]  RequestHandler | Process P3 completed after grant; resources released to available pool
+2026-05-10 20:19:39.233280 [INFO]             GUI | P3 request: ✓ GRANTED
+2026-05-10 20:19:39.233500 [DEBUG] SafetyAlgorithm | Safety check completed in 83 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:19:57.901350 [INFO]    BankerSystem | System initialized successfully
+2026-05-10 20:19:57.901742 [DEBUG] SafetyAlgorithm | Safety check completed in 63 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:19:57.904670 [INFO]             GUI | System reset to initial state
+2026-05-10 20:20:18.146074 [DEBUG]    BankerSystem | Allocated [1, 2, 2] to process 1
+2026-05-10 20:20:18.146179 [DEBUG] SafetyAlgorithm | Safety check completed in 32 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:20:18.146206 [INFO]  RequestHandler | Request GRANTED for P1 with safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:20:18.146227 [INFO]  RequestHandler | Process P1 completing
+2026-05-10 20:20:18.146249 [INFO]    BankerSystem | Process 1 deallocated, released [3, 2, 2]
+2026-05-10 20:20:18.146295 [DEBUG] SafetyAlgorithm | Safety check completed in 24 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:20:18.146315 [INFO]  RequestHandler | Process P1 completed after grant; resources released to available pool
+2026-05-10 20:20:18.146567 [INFO]             GUI | P1 request: ✓ GRANTED
+2026-05-10 20:20:18.146685 [DEBUG] SafetyAlgorithm | Safety check completed in 30 μs. Result: SAFE. Safe sequence: P1 → P3 → P0 → P2 → P4
+2026-05-10 20:20:34.024899 [DEBUG]    BankerSystem | Allocated [0, 1, 1] to process 3
+2026-05-10 20:20:34.025102 [DEBUG] SafetyAlgorithm | Safety check completed in 65 μs. Result: SAFE. Safe sequence: P3 → P0 → P1 → P2 → P4
+2026-05-10 20:20:34.025163 [INFO]  RequestHandler | Request GRANTED for P3 with safe sequence: P3 → P0 → P1 → P2 → P4
+2026-05-10 20:20:34.025210 [INFO]  RequestHandler | Process P3 completing
+2026-05-10 20:20:34.025252 [INFO]    BankerSystem | Process 3 deallocated, released [2, 2, 2]
+2026-05-10 20:20:34.025339 [DEBUG] SafetyAlgorithm | Safety check completed in 44 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:20:34.025384 [INFO]  RequestHandler | Process P3 completed after grant; resources released to available pool
+2026-05-10 20:20:34.025844 [INFO]             GUI | P3 request: ✓ GRANTED
+2026-05-10 20:20:34.026125 [DEBUG] SafetyAlgorithm | Safety check completed in 82 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:20:50.743224 [DEBUG]    BankerSystem | Allocated [7, 4, 3] to process 0
+2026-05-10 20:20:50.743501 [DEBUG] SafetyAlgorithm | Safety check completed in 127 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:20:50.743602 [INFO]  RequestHandler | Request GRANTED for P0 with safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:20:50.743678 [INFO]  RequestHandler | Process P0 completing
+2026-05-10 20:20:50.743754 [INFO]    BankerSystem | Process 0 deallocated, released [7, 5, 3]
+2026-05-10 20:20:50.743909 [DEBUG] SafetyAlgorithm | Safety check completed in 75 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:20:50.744005 [INFO]  RequestHandler | Process P0 completed after grant; resources released to available pool
+2026-05-10 20:20:50.744420 [INFO]             GUI | P0 request: ✓ GRANTED
+2026-05-10 20:20:50.744723 [DEBUG] SafetyAlgorithm | Safety check completed in 87 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:21:35.025325 [DEBUG]    BankerSystem | Allocated [6, 0, 0] to process 2
+2026-05-10 20:21:35.025558 [DEBUG] SafetyAlgorithm | Safety check completed in 62 μs. Result: SAFE. Safe sequence: P2 → P0 → P1 → P3 → P4
+2026-05-10 20:21:35.025626 [INFO]  RequestHandler | Request GRANTED for P2 with safe sequence: P2 → P0 → P1 → P3 → P4
+2026-05-10 20:21:35.025669 [INFO]  RequestHandler | Process P2 completing
+2026-05-10 20:21:35.025715 [INFO]    BankerSystem | Process 2 deallocated, released [9, 0, 2]
+2026-05-10 20:21:35.025803 [DEBUG] SafetyAlgorithm | Safety check completed in 45 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:21:35.025847 [INFO]  RequestHandler | Process P2 completed after grant; resources released to available pool
+2026-05-10 20:21:35.026271 [INFO]             GUI | P2 request: ✓ GRANTED
+2026-05-10 20:21:35.026552 [DEBUG] SafetyAlgorithm | Safety check completed in 108 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:21:55.154195 [DEBUG]    BankerSystem | Allocated [4, 3, 1] to process 4
+2026-05-10 20:21:55.154427 [DEBUG] SafetyAlgorithm | Safety check completed in 80 μs. Result: SAFE. Safe sequence: P1 → P3 → P4 → P0 → P2
+2026-05-10 20:21:55.154542 [INFO]  RequestHandler | Request GRANTED for P4 with safe sequence: P1 → P3 → P4 → P0 → P2
+2026-05-10 20:21:55.154595 [INFO]  RequestHandler | Process P4 completing
+2026-05-10 20:21:55.154646 [INFO]    BankerSystem | Process 4 deallocated, released [4, 3, 3]
+2026-05-10 20:21:55.154748 [DEBUG] SafetyAlgorithm | Safety check completed in 51 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
+2026-05-10 20:21:55.154797 [INFO]  RequestHandler | Process P4 completed after grant; resources released to available pool
+2026-05-10 20:21:55.155221 [INFO]             GUI | P4 request: ✓ GRANTED
+2026-05-10 20:21:55.155583 [DEBUG] SafetyAlgorithm | Safety check completed in 133 μs. Result: SAFE. Safe sequence: P0 → P1 → P2 → P3 → P4
